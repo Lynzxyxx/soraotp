@@ -1,6 +1,7 @@
 import './globals.css'
-import { IBM_Plex_Sans, IBM_Plex_Mono } from 'next/font/google'
-const sans = IBM_Plex_Sans({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--f-sans', display: 'swap' })
-const mono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--f-mono', display: 'swap' })
 export const metadata = { title: 'SoraOTP', description: 'Nomor virtual untuk menerima kode OTP' }
-export default function L({ children }) { return <html lang="id" className={sans.variable + ' ' + mono.variable} data-theme="dark" suppressHydrationWarning><head><script dangerouslySetInnerHTML={{ __html: "try{var t=localStorage.getItem('sora_theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.dataset.theme=t}catch(e){}" }} /></head><body>{children}</body></html> }
+export default function L({ children }) {
+  return <html lang="id" data-theme="light" suppressHydrationWarning><head>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
+    <script dangerouslySetInnerHTML={{ __html: "try{document.documentElement.dataset.theme=localStorage.getItem('sora_theme')||'light'}catch(e){}" }} /></head><body>{children}</body></html>
+}

@@ -8,7 +8,7 @@ async function hit(method, path, tpl, body) {
     const r = await fetch(BASE() + path, { method, cache: 'no-store', signal: AbortSignal.timeout(5000), body: body ? JSON.stringify(body) : undefined,
       headers: { Authorization: 'Bearer ' + process.env.NUSA_API_KEY, 'Content-Type': 'application/json' } })
     const t = await r.text()
-    return { method, path, tpl, status: r.status, ms: Date.now() - t0, body: t.replace(/\s+/g, ' ').slice(0, 240) }
+    return { method, path, tpl, status: r.status, ms: Date.now() - t0, body: (r.status === 405 ? 'Allow: ' + (r.headers.get('allow') || '-') + ' | ' : '') + t.replace(/\s+/g, ' ').slice(0, 240) }
   } catch (e) { return { method, path, tpl, status: 0, body: e.message } }
 }
 export async function POST(req) {

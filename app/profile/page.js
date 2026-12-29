@@ -1,4 +1,5 @@
 'use client'
+import AccountMenu from '@/components/AccountMenu'
 import { useState } from 'react'
 import { ref, update } from 'firebase/database'
 import { EmailAuthProvider, reauthenticateWithCredential, updatePassword } from 'firebase/auth'
@@ -33,6 +34,7 @@ function Body() {
       <input type="password" placeholder="Konfirmasi password baru" onChange={e => setP({ ...p, c: e.target.value })} />
       <button className="btn" onClick={pw}>Ganti Password</button></div>
     <TgLink />
+    <AccountMenu />
     {m && <div className="card mut">{m}</div>}
   </>
 }

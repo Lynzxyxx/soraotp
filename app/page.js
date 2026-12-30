@@ -50,6 +50,6 @@ export default function Landing() {
       <div className="apps3">{APPS.map(a => <div key={a}><i>{a.slice(0, 2).toUpperCase()}</i>{a}</div>)}</div></section>
     <section className="sec" id="faq"><h2>Pertanyaan umum</h2><div className="faq">{FAQ.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div></section>
     <div className="final"><div><h2>Siap menerima OTP pertama?</h2><div className="mut">Mulai dari Rp 5.000.</div></div><Cta className="btn xl" /></div>
-    <div className="lf"><span>© 2026 SoraOTP</span><span style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>{TG && <a href={TG}>Telegram</a>}<a href={igUrl(C.igAdmin)}>Instagram</a><a href={igUrl(C.igCs)}>CS</a><a href={ttUrl(C.tiktok)}>TikTok</a></span></div>
+    <div className="lf"><span>© 2026 SoraOTP</span><span style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>{TG && <a href={TG}>Telegram</a>}<a href={igUrl(C.igAdmin)}>Instagram</a><a href={igUrl(C.igCs)}>CS</a><a href={ttUrl(C.tiktok)}>TikTok</a><a href="/privasi">Kebijakan Privasi</a></span></div>
   </div>
 }

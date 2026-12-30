@@ -205,3 +205,42 @@ a.card.item,a.card.item:last-child{padding:14px 16px;border:1.5px solid var(--wa
 @keyframes up{from{opacity:0;transform:translateY(12px)}}@keyframes pop{50%{transform:scale(1.04)}}
 @media (prefers-reduced-motion:reduce){.word,.popg a,.demo .pop,.minus{animation:none}.rv{opacity:1;transform:none;transition:none}}
 .tag.expired,.tag.failed{color:var(--bad);border-color:var(--bad)}
+/* ===== layar lebar (PC) ===== */
+@media (min-width:900px){
+.lh{max-width:1100px;margin:0 auto;width:100%}
+.lh nav{display:flex;gap:28px}.lh .r>a,.lh .r>button{display:inline-flex}.lh .r .burger{display:none}
+.hero3{padding-top:56px;padding-bottom:48px}.hero3 h1{font-size:56px;line-height:1.12}
+.hero3 .row{flex-direction:row;justify-content:center;gap:12px}.hero3 .row .btn{width:auto;flex:0 0 auto;min-width:190px;text-align:center}
+.demo{max-width:400px}
+.sec{max-width:1100px;margin-left:auto;margin-right:auto}
+.final{max-width:1100px;margin:40px auto}
+.wrap{max-width:920px;padding-top:32px}
+.top{padding-left:max(24px,calc((100% - 920px)/2));padding-right:max(24px,calc((100% - 920px)/2))}
+.balance{padding:34px 36px;background-position:right center;background-size:60% auto;background-repeat:no-repeat}.balance b{font-size:42px}
+.quick{gap:16px}.quick a{padding:22px 8px;font-size:14px}
+.popg{grid-template-columns:repeat(8,1fr)}
+.apps{grid-template-columns:1fr 1fr}
+.bnav{left:50%;right:auto;transform:translateX(-50%);width:520px;bottom:16px;border:1px solid var(--line);border-radius:24px;box-shadow:0 14px 40px #0006}
+.aucard{max-width:440px;margin:40px auto;background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:0 20px 60px #0004}
+.aucard form input:not([type=checkbox]){--inp:var(--bg)}
+}
+/* ===== PC: susunan seperti rekaman referensi (tanpa menambah animasi/bagian) ===== */
+@media (min-width:900px){
+.land{max-width:none;padding-left:0;padding-right:0}
+.lh{max-width:1180px;padding-left:24px;padding-right:24px}
+.lh nav{margin:0 auto}
+.hero3,.land .stats,.sec,.land .lf{width:100%;max-width:1180px;margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px;box-sizing:border-box}
+.hero3{grid-template-columns:1.15fr .85fr;text-align:left;min-height:560px;align-items:center;background:radial-gradient(circle at 80% 40%,#8b3dff30,transparent 45%)}
+.hero3 .row,.hero3 .trust{justify-content:flex-start}.hero3 h1{font-size:54px;font-weight:700}
+.hero3 .row .btn{min-width:150px}
+.hero3 .demo .mc{width:250px}.hero3 .demo .mc:nth-of-type(2){align-self:flex-end}.hero3 .demo .mc:nth-of-type(3){align-self:center}
+.land .stats{border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;background:transparent;max-width:1100px;margin-top:24px}
+.land .stats div{border:0;text-align:center;padding:40px 14px}.land .stats b{font:700 36px var(--f-sans),sans-serif}
+.sec{padding-top:88px}.sec>h2{font-size:34px;font-weight:700}.sec .sub2{margin-bottom:36px}
+.sec>h2+div{margin-top:28px}
+.fg{grid-template-columns:repeat(3,1fr);gap:18px}.fg .card{padding:24px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}.steps>div{display:block;text-align:center;border:0}.steps i{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--s2);margin-bottom:14px}
+.apps3{grid-template-columns:repeat(6,1fr);max-width:840px;margin-left:auto;margin-right:auto;gap:16px}.apps3 div{border-radius:18px;padding:22px 6px}
+.faq{max-width:720px;margin-left:auto;margin-right:auto}.faq details{border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px;background:var(--s1)}
+.final{max-width:980px;margin:96px auto 40px;padding:56px 24px}
+}

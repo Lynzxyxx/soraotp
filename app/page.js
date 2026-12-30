@@ -1,3 +1,5 @@
+import Demo, { Word } from '@/components/Demo'
+import Reveal from '@/components/Reveal'
 import Cta from '@/components/Cta'
 import Stats from '@/components/Stats'
 import LandMenu from '@/components/LandMenu'
@@ -28,19 +30,17 @@ const FAQ = [
 ]
 export default function Landing() {
   return <div className="land">
+    <Reveal />
     <header className="lh"><div className="brand"><img src="/logo-sm.webp" alt="" width="28" height="28" />Sora<span>OTP</span></div>
       <nav><a href="#fitur">Fitur</a><a href="#cara">Cara pakai</a><a href="#faq">FAQ</a></nav>
       <div className="r"><Cta className="btn d" /><LandMenu /></div></header>
     <section className="hero3">
       <div><span className="badge">verifikasi nomor virtual, tanpa kartu SIM</span>
-        <h1>Platform Nomor Virtual OTP Cepat &amp; <em>Terpercaya</em></h1>
+        <h1>Platform Nomor Virtual OTP yang <Word /></h1>
         <p>Beli nomor, pakai untuk verifikasi, ambil kodenya. Semua dari satu dashboard, dibayar lewat QRIS.</p>
         <div className="row" style={{ marginTop: 0 }}><Cta className="btn xl" /><a className="btn d xl" href="#fitur">Lihat fitur</a></div>
         <div className="trust"><span>Aktif 24 jam</span><span>Bayar QRIS</span><span>Refund otomatis</span></div></div>
-      <div className="mock" aria-hidden="true">
-        <div className="mc a"><small>WhatsApp</small><div className="nm">+62 858 1234 5678</div><span className="ok2">Nomor berhasil dibuat</span></div>
-        <div className="mc b"><small>OTP diterima</small><div className="cd">493728</div><span className="btn xs">Salin OTP</span></div>
-        <div className="mc c"><small>Saldo</small><div className="nm">Rp 100.000</div></div></div>
+      <Demo />
     </section>
     <Stats />
     <section className="sec" id="fitur"><h2>Fitur</h2><p className="sub2">Yang kamu butuhkan untuk menerima OTP, tanpa tambahan yang tidak perlu.</p>

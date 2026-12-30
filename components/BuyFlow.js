@@ -8,6 +8,7 @@ export default function BuyFlow({ onBuy }) {
   const [step, setStep] = useState(1), [apps, setApps] = useState(null), [cs, setCs] = useState([]), [app, setApp] = useState(null)
   const [q, setQ] = useState(''), [cq, setCq] = useState(''), [open, setOpen] = useState(''), [pm, setPm] = useState({}), [sel, setSel] = useState(null)
   const [err, setErr] = useState(''), [buying, setBuying] = useState(false)
+  useEffect(() => { setQ(lc(new URLSearchParams(window.location.search).get('app') || '')) }, [])
   useEffect(() => { (async () => {
     try {
       const c = (await api('/api/catalog?type=country')).data; setCs(c)

@@ -1,6 +1,6 @@
 import Cta from '@/components/Cta'
 import Stats from '@/components/Stats'
-import ThemeToggle from '@/components/ThemeToggle'
+import LandMenu from '@/components/LandMenu'
 import { CONTACT as C, igUrl, ttUrl } from '@/lib/contact'
 const TG = process.env.NEXT_PUBLIC_TELEGRAM_URL
 const FEAT = [
@@ -30,10 +30,10 @@ export default function Landing() {
   return <div className="land">
     <header className="lh"><div className="brand"><img src="/logo-sm.webp" alt="" width="28" height="28" />Sora<span>OTP</span></div>
       <nav><a href="#fitur">Fitur</a><a href="#cara">Cara pakai</a><a href="#faq">FAQ</a></nav>
-      <div className="r"><ThemeToggle /><Cta className="btn d" /></div></header>
+      <div className="r"><Cta className="btn d" /><LandMenu /></div></header>
     <section className="hero3">
       <div><span className="badge">verifikasi nomor virtual, tanpa kartu SIM</span>
-        <h1>Nomor virtual OTP yang cepat &amp; <em>praktis</em>.</h1>
+        <h1>Platform Nomor Virtual OTP Cepat &amp; <em>Terpercaya</em></h1>
         <p>Beli nomor, pakai untuk verifikasi, ambil kodenya. Semua dari satu dashboard, dibayar lewat QRIS.</p>
         <div className="row" style={{ marginTop: 0 }}><Cta className="btn xl" /><a className="btn d xl" href="#fitur">Lihat fitur</a></div>
         <div className="trust"><span>Aktif 24 jam</span><span>Bayar QRIS</span><span>Refund otomatis</span></div></div>

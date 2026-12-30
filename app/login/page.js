@@ -72,6 +72,7 @@ export default function Login() {
   return <div className="au"><div className="tr"><ThemeToggle /></div>
     <div className="aucard">
       <div className="aubrand"><img src="/logo-sm.webp" alt="" width="38" height="38" />Sora<span>OTP</span></div>
+      <a className="back" href="/">← Kembali ke beranda</a>
       <h1>{verifying ? 'Verifikasi Email' : reg ? 'Buat Akun' : 'Selamat Datang Kembali'}</h1>
       <p className="ausub">{verifying ? <>Masukkan kode 6 digit yang dikirim ke <b>{email()}</b></> : reg ? 'Daftar dengan email. Kami kirim kode verifikasi 6 digit.' : 'Masukkan data kamu untuk masuk ke dashboard'}</p>
       {verifying ? <form onSubmit={verify}>

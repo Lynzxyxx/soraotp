@@ -4,6 +4,7 @@ import { onAuthStateChanged, signOut } from 'firebase/auth'
 import { ref, onValue, set } from 'firebase/database'
 import { useRouter, usePathname } from 'next/navigation'
 import Link from 'next/link'
+import BottomNav from '@/components/BottomNav'
 import BuyFeed from '@/components/BuyFeed'
 import { auth, db, rp } from '@/lib/firebase'
 const Ctx = createContext(null)
@@ -36,7 +37,7 @@ export default function Shell({ children }) {
     <Top saldo={me.saldo} />
     <BuyFeed />
     <main className="wrap">{children}</main>
-    <div className="bnav">{[['/dashboard','Beranda'],['/riwayat','Riwayat'],['/beli','Beli'],['/deposit','Saldo'],['/profile','Akun']].map(([h, t]) => <Link key={h} href={h} className={(h === '/beli' ? 'mid ' : '') + (path === h ? 'on' : '')}>{t}</Link>)}</div>
+    <BottomNav path={path} />
     <footer>© 2026 <b>SoraOTP</b></footer>
   </Ctx.Provider>
 }

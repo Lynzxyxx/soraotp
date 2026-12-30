@@ -204,3 +204,4 @@ a.card.item,a.card.item:last-child{padding:14px 16px;border:1.5px solid var(--wa
 .popg a:active{transform:scale(.95)}
 @keyframes up{from{opacity:0;transform:translateY(12px)}}@keyframes pop{50%{transform:scale(1.04)}}
 @media (prefers-reduced-motion:reduce){.word,.popg a,.demo .pop,.minus{animation:none}.rv{opacity:1;transform:none;transition:none}}
+.tag.expired,.tag.failed{color:var(--bad);border-color:var(--bad)}

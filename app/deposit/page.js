@@ -12,7 +12,7 @@ function Body() {
   useEffect(() => { api('/api/quote').then(setCfg).catch(() => {}) }, [])
   useEffect(() => watchMine('deposits', me.uid, setList, setMsg), [me.uid])
   const a = Number(amount) || 0, { fee, total } = calcDeposit(a, cfg)
-  const pending = list.find(d => d.status === 'pending')
+  const pending = list.find(d => d.status === 'pending' && (!d.expiresAt || d.expiresAt > Date.now()))
   async function pay() {
     setBusy(true); setMsg('')
     try { const j = await api('/api/deposit', { method: 'POST', body: JSON.stringify({ amount: a }) }); r.push('/deposit/' + j.id) }

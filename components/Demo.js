@@ -13,7 +13,7 @@ export default function Demo() {
   const num = NUM.slice(0, Math.max(0, t - 5)), otp = OTP.slice(0, Math.max(0, Math.floor((t - 45) / 3)))
   const cut = Math.min(1, Math.max(0, (t - 25) / 15)), saldo = 100000 - Math.round(cut * 2500)
   return <div className="demo" aria-label="">
-    <small className="cap">.</small>
+    <small className="cap"></small>
     <div className="mc"><small>WhatsApp · nomor</small><div className="nm">{num || 'Mencari nomor…'}</div></div>
     <div className={'mc' + (t > 25 ? ' pop' : ' dim')}><small>Saldo</small><div className="nm">Rp {saldo.toLocaleString('id-ID')}</div>{t > 25 && <span className="minus">- Rp 2.500</span>}</div>
     <div className={'mc' + (t > 45 ? ' pop' : ' dim')}><small>{otp.length === 6 ? 'OTP diterima ✓' : 'Menunggu OTP…'}</small><div className="cd">{otp.padEnd(6, '•')}</div></div>
